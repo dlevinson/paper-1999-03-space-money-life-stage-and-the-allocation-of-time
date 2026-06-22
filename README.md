@@ -1,5 +1,9 @@
 # Space, Money, Life-Stage, and the Allocation of Time
 
+## Contribution
+
+This paper converts the 1990 Nationwide Personal Transportation Survey into activity-duration measures to explain travel as part of a 24-hour time budget. It shows that activity duration strongly predicts travel duration and that working—and the resulting loss of discretionary time—matters more for time allocation than income or suburban location alone.
+
 ## Bibliographic Information
 
 - Row ID: `paper-1999-03`
